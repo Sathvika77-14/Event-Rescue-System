@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Rescue – Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="light">
+  <header>
+    <h1>Event Rescue</h1>
+    <button id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <main id="mainContent">
+    <!-- Login form (shown when not authenticated) -->
+    <section id="loginSection" class="card">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <label>Email:<br /><input type="email" id="email" required /></label>
+        <label>Password:<br /><input type="password" id="password" required /></label>
+        <button type="submit">Log In</button>
+      </form>
+      <p id="loginError" class="error"></p>
+    </section>
+
+    <!-- Dashboard (hidden until login) -->
+    <section id="dashboardSection" class="card hidden">
+      <h2>Agenda</h2>
+      <button id="addAgendaBtn">+ Add Item</button>
+      <ul id="agendaList"></ul>
+    </section>
+  </main>
+
+  <!-- Modal for adding/editing agenda items -->
+  <div id="agendaModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h3 id="modalTitle">Add Agenda Item</h3>
+      <form id="agendaForm">
+        <label>Title:<br /><input type="text" id="itemTitle" required /></label>
+        <label>Start Time:<br /><input type="datetime-local" id="startTime" required /></label>
+        <label>End Time:<br /><input type="datetime-local" id="endTime" required /></label>
+        <label>Location:<br /><input type="text" id="location" /></label>
+        <label>Vendor ID (optional):<br /><input type="number" id="vendorId" min="1" /></label>
+        <button type="submit" id="saveItemBtn">Save</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

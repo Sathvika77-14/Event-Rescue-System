@@ -1,0 +1,10 @@
+[
+  {"name": "Sri Catering", "category": "catering", "rating": 4.2, "distance_km": 5, "price": 300, "available": true},
+  {"name": "Annapoorna Caterers", "category": "catering", "rating": 4.6, "distance_km": 8, "price": 350, "available": true},
+  {"name": "Quick Bites", "category": "catering", "rating": 4.0, "distance_km": 3, "price": 250, "available": true},
+  {"name": "Royal Feast", "category": "catering", "rating": 4.8, "distance_km": 15, "price": 500, "available": false},
+  {"name": "Frame Studio", "category": "photography", "rating": 4.4, "distance_km": 4, "price": 15000, "available": true},
+  {"name": "Click Moments", "category": "photography", "rating": 4.5, "distance_km": 6, "price": 18000, "available": true},
+  {"name": "Rose Decor", "category": "decor", "rating": 4.3, "distance_km": 5, "price": 25000, "available": true},
+  {"name": "Floral Dreams", "category": "decor", "rating": 4.6, "distance_km": 9, "price": 30000, "available": true}
+]

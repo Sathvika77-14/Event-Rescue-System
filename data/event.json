@@ -1,0 +1,10 @@
+{
+  "event_name": "Priya & Arun Wedding",
+  "buffer": 15,
+  "events": [
+    {"id": "decor", "name": "Hall Decoration", "start": 480, "duration": 120, "depends_on": [], "vendor": "Rose Decor", "category": "decor"},
+    {"id": "photo", "name": "Photoshoot", "start": 600, "duration": 60, "depends_on": ["decor"], "vendor": "Frame Studio", "category": "photography"},
+    {"id": "guests", "name": "Guest Arrival", "start": 660, "duration": 60, "depends_on": ["decor"], "vendor": "-", "category": "guests"},
+    {"id": "catering", "name": "Lunch Service", "start": 720, "duration": 90, "depends_on": ["guests"], "vendor": "Sri Catering", "category": "catering"}
+  ]
+}
