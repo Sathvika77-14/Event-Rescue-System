@@ -8,3 +8,4 @@ requests
 qrcode
 pillow
 google-genai
+langgraph
